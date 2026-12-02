@@ -48,7 +48,7 @@ http:
           {
             "doctorDetails": [
               {
-                "doctorHmisRefrenceId": "53862783"
+                "doctorHmisRefrenceId": "36137336"
               }
             ],
             "diagnosis": [
@@ -59,12 +59,11 @@ http:
                 "isActive": true
               }
             ],
-            "hmisRequestId": "64312391",
-            "eligibilityRefrenceId": "33542772"
+            "eligibilityRefrenceId": "46600243"
           }
   auth:
     type: bearer
-    token: eyJhbGciOiJIUzI1NiJ9.eyJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJJTlRfUFROVF9DIiwiSU5UX1BUTlRfViIsIklOVF9JTlNfViIsIklOVF9JTlNfQyIsIklOVF9FTEdfViIsIklOVF9FTEdfQyIsIklOVF9FTEdfVSIsIklOVF9DTE1fViIsIklOVF9DTE1fQyIsIklOVF9DTE1fVSIsIklOVF9DTE1fUyIsIklOVF9QQV9WIiwiSU5UX1BBX0MiLCJJTlRfUEFfVSIsIklOVF9QRFRfViIsIklOVF9QRFRfQyIsIklOVF9QRFRfVSIsIklOVF9RUllfViIsIklOVF9RUllfUiIsIklOVF9BQkhfQyIsIklOVF9BQkhfVlJGIiwiSU5UX0FCSF9WIiwiSU5UX0RPQ19DIiwiSU5UX0RPQ19WIiwiSU5UX1BZUl9DIiwiSU5UX1BZUl9WIiwiSU5UX01TVERfViIsIklOVF9PVFBfQyJdLCJyb2xlcyI6WyJST0xFX0hNSVNfVVNFUiJdLCJ0ZW5hbnRJZCI6MSwiaWQiOjgsInR5cGUiOiJhY2Nlc3MiLCJqdGkiOiI0MjRjY2JkOC1jOTBlLTRhNTYtODljMi0zNGE4ZWNlZjNkYTEiLCJ1c2VybmFtZSI6Im9uZSB1c2VyIiwiaWF0IjoxNzk1NDE4MjQwLCJleHAiOjE3OTU0NTQyNDB9.weAg2sNd1aqA6ekAyebaMP67sH4jTN1SqyF1QnDzqAU
+    token: ""
 
 settings:
   encodeUrl: false

@@ -5,7 +5,7 @@ info:
 
 http:
   method: post
-  url: http://localhost:8080/service/claim/api/hmis/coverage-eligibility/fetch/25396033
+  url: http://localhost:8080/service/claim/api/hmis/coverage-eligibility/fetch/46600243
   headers:
     - name: Accept
       value: application/json

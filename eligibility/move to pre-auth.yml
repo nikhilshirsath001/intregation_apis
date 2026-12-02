@@ -41,8 +41,8 @@ http:
     type: json
     data: |-
       {
-        "eligibilityHmisReferenceId":"25396033",
-        "patientReferenceId":"75235024"
+        "eligibilityHmisReferenceId":"46600243",
+        "patientReferenceId":"16439096"
       }
   auth:
     type: bearer
