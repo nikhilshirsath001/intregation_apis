@@ -1,0 +1,56 @@
+info:
+  name: validate OTP
+  type: http
+  seq: 2
+
+http:
+  method: post
+  url: http://localhost:8080/service/abdm/v3/hmis/healthId/enrollment/aadhaarBased/validateOtp
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Accept-Language
+      value: en-US,en;q=0.9
+    - name: Connection
+      value: keep-alive
+    - name: Content-Type
+      value: application/json
+    - name: Cookie
+      value: AuthToken=eyJhbGciOiJIUzI1NiJ9.eyJhcHBsaWNhdGlvblR5cGUiOiJXRUIiLCJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJVU0VfQyIsIlVTRV9VIiwiVVNFX1YiLCJJTlNfViIsIklOU19DIiwiRUxHX1YiLCJFTEdfVSIsIkVMR19DIiwiQ0xNX1YiLCJDTE1fQyIsIkNMTV9VIiwiQ0xNX1MiLCJDTE1fQSIsIlBBX1YiLCJQQV9DIiwiUEFfVSIsIlBBX0EiLCJQRFRfViIsIlBEVF9DIiwiUERUX1UiLCJQRFRfQSIsIlFSWV9WIiwiUVJZX1IiLCJCSUxfViIsIkJJTF9VIiwiUFJBX0MiLCJQUkFfViIsIlBSQV9TQyIsIlBSQV9EIiwiUFJBX1AiLCJQVE5UX0MiLCJQVE5UX1YiLCJBQkhfQyIsIkFCSF9WUkYiLCJBQkhfViJdLCJyb2xlcyI6WyJST0xFX0ZBQ0lMSVRZX0FETUlOIl0sInRlbmFudElkIjoxLCJpZCI6NCwidHlwZSI6ImFjY2VzcyIsImp0aSI6ImQwZmQwZmMzLWJlOWQtNDJkMi05MjIwLTgzOGUxNTNmZTQwOCIsInVzZXJuYW1lIjoiUGFyYW1vdW50IEFkbWluIiwiaWF0IjoxNzk1NTg0ODExLCJleHAiOjE3OTU2MjA4MTF9.fM0xtMQkax6woLNJJpsSumu-eBHX6GumphZLDBOxM94
+    - name: Origin
+      value: http://localhost:4200
+    - name: Referer
+      value: http://localhost:4200/
+    - name: Sec-Fetch-Dest
+      value: empty
+    - name: Sec-Fetch-Mode
+      value: cors
+    - name: Sec-Fetch-Site
+      value: same-site
+    - name: User-Agent
+      value: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36
+    - name: X-Requested-With
+      value: XMLHttpRequest
+    - name: sec-ch-ua
+      value: '"Not-A.Brand";v="99", "Google Chrome";v="157", "Chromium";v="157"'
+    - name: sec-ch-ua-mobile
+      value: ?0
+    - name: sec-ch-ua-platform
+      value: '"Windows"'
+  body:
+    type: json
+    data: |-
+      {
+        "mobileNumber": "7775085280",
+        "otp": "925316",
+        "txnId": "339282b1-6d23-4a16-92ce-7c47ff901c7e",
+        "loginHint": "aadhaar"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

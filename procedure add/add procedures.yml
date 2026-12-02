@@ -1,0 +1,31 @@
+info:
+  name: add procedures
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: http://localhost:8083/service/claim/api/pmjay/process-file?policyNumber=PMJAY%2FHP%2FS%2FG
+  headers:
+    - name: X-Hospital-ID
+      value: "1"
+    - name: X-Tenant-ID
+      value: "1"
+    - name: X-User-ID
+      value: "1"
+    - name: X-User-Name
+      value: sameer
+    - name: X-User-Roles
+      value: ROLE_FACILITY_ADMIN
+  params:
+    - name: policyNumber
+      value: PMJAY%2FHP%2FS%2FG
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

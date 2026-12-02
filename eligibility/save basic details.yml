@@ -1,0 +1,67 @@
+info:
+  name: save basic details
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/service/claim/api/hmis/coverage-eligibility/submit/basic-details
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Accept-Language
+      value: en-US,en;q=0.9
+    - name: Connection
+      value: keep-alive
+    - name: Origin
+      value: http://localhost:4200
+    - name: Referer
+      value: http://localhost:4200/
+    - name: Sec-Fetch-Dest
+      value: empty
+    - name: Sec-Fetch-Mode
+      value: cors
+    - name: Sec-Fetch-Site
+      value: same-site
+    - name: User-Agent
+      value: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/154.0.0.0 Safari/537.36
+    - name: X-Requested-With
+      value: XMLHttpRequest
+    - name: sec-ch-ua
+      value: '"Chromium";v="154", "Google Chrome";v="154", "Not A^(Brand";v="99"'
+    - name: sec-ch-ua-mobile
+      value: ?0
+    - name: sec-ch-ua-platform
+      value: '"Windows"'
+    - name: Cookie
+      value: AuthToken=eyJhbGciOiJIUzI1NiJ9.eyJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJVU0VfQyIsIlVTRV9VIiwiVVNFX1YiLCJJTlNfViIsIklOU19DIiwiRUxHX1YiLCJFTEdfVSIsIkVMR19DIiwiQ0xNX1YiLCJDTE1fQyIsIkNMTV9VIiwiQ0xNX1MiLCJDTE1fQSIsIlBBX1YiLCJQQV9DIiwiUEFfVSIsIlBBX0EiLCJQRFRfViIsIlBEVF9DIiwiUERUX1UiLCJQRFRfQSIsIlFSWV9WIiwiUVJZX1IiLCJCSUxfViIsIkJJTF9VIiwiUFROVF9DIiwiUFROVF9WIiwiQUJIX0MiLCJBQkhfVlJGIiwiQUJIX1YiXSwicm9sZXMiOlsiUk9MRV9GQUNJTElUWV9BRE1JTiJdLCJ0ZW5hbnRJZCI6MSwiaWQiOjQsInR5cGUiOiJhY2Nlc3MiLCJqdGkiOiI5ZDk5MmIzNy01NmM3LTRmNTMtYjJjYi02NWMxZDk5ZWVjZTMiLCJ1c2VybmFtZSI6IlBhcmFtb3VudCBBZG1pbiIsImlhdCI6MTc5MzYwMzI1NSwiZXhwIjoxNzkzNjM5MjU1fQ.hxNkUSOfe9kGzmwv0cdCbiPkvFwO-ajVBNYa3dHvDmQ
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiJ9.eyJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJVU0VfQyIsIlVTRV9VIiwiVVNFX1YiLCJJTlNfViIsIklOU19DIiwiRUxHX1YiLCJFTEdfVSIsIkVMR19DIiwiQ0xNX1YiLCJDTE1fQyIsIkNMTV9VIiwiQ0xNX1MiLCJDTE1fQSIsIlBBX1YiLCJQQV9DIiwiUEFfVSIsIlBBX0EiLCJQRFRfViIsIlBEVF9DIiwiUERUX1UiLCJQRFRfQSIsIlFSWV9WIiwiUVJZX1IiLCJCSUxfViIsIkJJTF9VIiwiUFROVF9DIiwiUFROVF9WIiwiQUJIX0MiLCJBQkhfVlJGIiwiQUJIX1YiXSwicm9sZXMiOlsiUk9MRV9GQUNJTElUWV9BRE1JTiJdLCJ0ZW5hbnRJZCI6MSwiaWQiOjQsInR5cGUiOiJhY2Nlc3MiLCJqdGkiOiI5ZDk5MmIzNy01NmM3LTRmNTMtYjJjYi02NWMxZDk5ZWVjZTMiLCJ1c2VybmFtZSI6IlBhcmFtb3VudCBBZG1pbiIsImlhdCI6MTc5MzYwMzI1NSwiZXhwIjoxNzkzNjM5MjU1fQ.hxNkUSOfe9kGzmwv0cdCbiPkvFwO-ajVBNYa3dHvDmQ
+    - name: Content-Type
+      value: multipart/form-data
+  body:
+    type: multipart-form
+    data:
+      - name: basicDetails
+        type: text
+        value: |-
+          {
+             "claimId":null,
+             "eligibilityId":null,
+             "patientRefrenceId":"85479581",
+             "insuranceClaimId":"",
+             "wardName":"test",
+             "bedNumber":"2",
+             "ipdNumber":"",
+             "claimUse":"Auth-Requirements"
+          }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiJ9.eyJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJJTlRfUFROVF9DIiwiSU5UX1BUTlRfViIsIklOVF9JTlNfViIsIklOVF9JTlNfQyIsIklOVF9FTEdfViIsIklOVF9FTEdfQyIsIklOVF9FTEdfVSIsIklOVF9DTE1fViIsIklOVF9DTE1fQyIsIklOVF9DTE1fVSIsIklOVF9DTE1fUyIsIklOVF9QQV9WIiwiSU5UX1BBX0MiLCJJTlRfUEFfVSIsIklOVF9QRFRfViIsIklOVF9QRFRfQyIsIklOVF9QRFRfVSIsIklOVF9RUllfViIsIklOVF9RUllfUiIsIklOVF9BQkhfQyIsIklOVF9BQkhfVlJGIiwiSU5UX0FCSF9WIiwiSU5UX0RPQ19DIiwiSU5UX0RPQ19WIiwiSU5UX1BZUl9DIiwiSU5UX1BZUl9WIiwiSU5UX01TVERfViIsIklOVF9PVFBfQyJdLCJyb2xlcyI6WyJST0xFX0hNSVNfVVNFUiJdLCJ0ZW5hbnRJZCI6MSwiaWQiOjgsInR5cGUiOiJhY2Nlc3MiLCJqdGkiOiI0MjRjY2JkOC1jOTBlLTRhNTYtODljMi0zNGE4ZWNlZjNkYTEiLCJ1c2VybmFtZSI6Im9uZSB1c2VyIiwiaWF0IjoxNzk1NDE4MjQwLCJleHAiOjE3OTU0NTQyNDB9.weAg2sNd1aqA6ekAyebaMP67sH4jTN1SqyF1QnDzqAU
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

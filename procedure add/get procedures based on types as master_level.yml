@@ -1,0 +1,28 @@
+info:
+  name: get procedures based on types as master_level
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://localhost:8080/service/claim/api/hmis/pmjay/procedure-data
+  body:
+    type: json
+    data: |-
+      { 
+        "type":"MASTER_LEVEL",
+        "policyNumber":"PMJAY/HP/S/G",
+        "category_code":"",
+        "procedure_code":"",
+        "policy_code":""
+      }
+  auth:
+    type: bearer
+    token: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

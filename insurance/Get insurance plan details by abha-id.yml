@@ -1,0 +1,18 @@
+info:
+  name: Get insurance plan details by abha-id
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: http://localhost:8080/service/claim/api/v1/hmis/insurance-plan/details/abha-number/91-4737-0383-8465
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiJ9.eyJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJJTlRfUFROVF9DIiwiSU5UX1BUTlRfViIsIklOVF9JTlNfViIsIklOVF9JTlNfQyIsIklOVF9FTEdfViIsIklOVF9FTEdfQyIsIklOVF9FTEdfVSIsIklOVF9DTE1fViIsIklOVF9DTE1fQyIsIklOVF9DTE1fVSIsIklOVF9DTE1fUyIsIklOVF9QQV9WIiwiSU5UX1BBX0MiLCJJTlRfUEFfVSIsIklOVF9QRFRfViIsIklOVF9QRFRfQyIsIklOVF9QRFRfVSIsIklOVF9RUllfViIsIklOVF9RUllfUiIsIklOVF9BQkhfQyIsIklOVF9BQkhfVlJGIiwiSU5UX0FCSF9WIiwiSU5UX09UUF9DIl0sInJvbGVzIjpbIlJPTEVfSE1JU19VU0VSIl0sInRlbmFudElkIjoxLCJpZCI6OCwidHlwZSI6ImFjY2VzcyIsImp0aSI6IjM1NWM1ZGY1LWYwNjUtNDBlYi1hNWRjLTM3MzQ5N2E0NmUxZCIsInVzZXJuYW1lIjoib25lIHVzZXIiLCJpYXQiOjE3OTQ5MDM4NDcsImV4cCI6MTc5NDkzOTg0N30.wkRubhWWzsKPs8VrfEoiRF916Bs8dMdrvv38V4KTmw8
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

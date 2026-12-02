@@ -1,0 +1,23 @@
+info:
+  name: LoginRequest
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/service/auth/api/v1/hmis/user-login
+  body:
+    type: json
+    data: |-
+      {
+        "username":"one.user",
+        "password":"Sumasoft@123"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

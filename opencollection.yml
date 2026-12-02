@@ -1,0 +1,26 @@
+opencollection: 1.0.0
+
+info:
+  name: onehcx_intergation_apis
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
+
+request:
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiJ9.eyJhcHBsaWNhdGlvblR5cGUiOiJXRUIiLCJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJJTlRfUFROVF9DIiwiSU5UX1BUTlRfViIsIklOVF9JTlNfViIsIklOVF9JTlNfQyIsIklOVF9FTEdfViIsIklOVF9FTEdfQyIsIklOVF9FTEdfVSIsIklOVF9DTE1fViIsIklOVF9DTE1fQyIsIklOVF9DTE1fVSIsIklOVF9DTE1fUyIsIklOVF9QQV9WIiwiSU5UX1BBX0MiLCJJTlRfUEFfVSIsIklOVF9QRFRfViIsIklOVF9QRFRfQyIsIklOVF9QRFRfVSIsIklOVF9RUllfViIsIklOVF9RUllfUiIsIklOVF9BQkhfQyIsIklOVF9BQkhfVlJGIiwiSU5UX0FCSF9WIiwiSU5UX0RPQ19DIiwiSU5UX0RPQ19WIiwiSU5UX1BZUl9DIiwiSU5UX1BZUl9WIiwiSU5UX01TVERfViIsIklOVF9QQ0RSX1YiLCJJTlRfT1RQX0MiXSwicm9sZXMiOlsiUk9MRV9ITUlTX1VTRVIiXSwidGVuYW50SWQiOjEsImlkIjo4LCJ0eXBlIjoiYWNjZXNzIiwianRpIjoiOTI2Mjg5ZmYtMWI5MC00YzE0LThlYzgtOGM5YjUzZWQwZWU3IiwidXNlcm5hbWUiOiJvbmUgdXNlciIsImlhdCI6MTc5NjExODIxMiwiZXhwIjoxNzk2MTU0MjEyfQ.UM4g5F5bFehtcrnAzapiowrDONaZoVHQ5l6J8bMtWbI
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

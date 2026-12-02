@@ -1,0 +1,64 @@
+info:
+  name: process insurance plan
+  type: http
+  seq: 3
+
+http:
+  method: post
+  url: http://localhost:8080/service/claim/api/v1/hmis/insurance-plan/insuranceplan/request
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Accept-Language
+      value: en-US,en;q=0.9
+    - name: Connection
+      value: keep-alive
+    - name: Content-Type
+      value: application/json
+    - name: Cookie
+      value: AuthToken=eyJhbGciOiJIUzI1NiJ9.eyJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJVU0VfQyIsIlVTRV9VIiwiVVNFX1YiLCJJTlNfViIsIklOU19DIiwiRUxHX1YiLCJFTEdfVSIsIkVMR19DIiwiQ0xNX1YiLCJDTE1fQyIsIkNMTV9VIiwiQ0xNX1MiLCJDTE1fQSIsIlBBX1YiLCJQQV9DIiwiUEFfVSIsIlBBX0EiLCJQRFRfViIsIlBEVF9DIiwiUERUX1UiLCJQRFRfQSIsIlFSWV9WIiwiUVJZX1IiLCJCSUxfViIsIkJJTF9VIiwiUFROVF9DIiwiUFROVF9WIiwiQUJIX0MiLCJBQkhfVlJGIiwiQUJIX1YiXSwicm9sZXMiOlsiUk9MRV9GQUNJTElUWV9BRE1JTiJdLCJ0ZW5hbnRJZCI6MSwiaWQiOjQsInR5cGUiOiJhY2Nlc3MiLCJqdGkiOiI3MWRkY2M1Ny1mYTI3LTRhMzUtOTgyYS00ZmJjOTdlMWJmZTAiLCJ1c2VybmFtZSI6IlBhcmFtb3VudCBBZG1pbiIsImlhdCI6MTc5NDg5MTYwMiwiZXhwIjoxNzk0OTI3NjAyfQ.GiBx5Q4ikU5Jn0wCsSEp23BpSCJKVvHiIq9NlDfwr6c
+    - name: Origin
+      value: http://localhost:4200
+    - name: Referer
+      value: http://localhost:4200/
+    - name: Sec-Fetch-Dest
+      value: empty
+    - name: Sec-Fetch-Mode
+      value: cors
+    - name: Sec-Fetch-Site
+      value: same-site
+    - name: User-Agent
+      value: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36
+    - name: X-Requested-With
+      value: XMLHttpRequest
+    - name: sec-ch-ua
+      value: '"Not-A.Brand";v="99", "Google Chrome";v="157", "Chromium";v="157"'
+    - name: sec-ch-ua-mobile
+      value: ?0
+    - name: sec-ch-ua-platform
+      value: '"Windows"'
+  body:
+    type: json
+    data: |-
+      {
+        "insurancePayloadList": [
+          {
+            "policyNumber": "PMJAY/HP/S/G",
+            "abhaNumber": "91621454041826",
+            "mobileNumber": "9805866192",
+            "memberId": "SBXSTG068",
+            "insuranceCompanyName": "SHA HP",
+            "recipientCode": "1518@hcx"
+          }
+        ]
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiJ9.eyJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJJTlRfUFROVF9DIiwiSU5UX1BUTlRfViIsIklOVF9JTlNfViIsIklOVF9JTlNfQyIsIklOVF9FTEdfViIsIklOVF9FTEdfQyIsIklOVF9FTEdfVSIsIklOVF9DTE1fViIsIklOVF9DTE1fQyIsIklOVF9DTE1fVSIsIklOVF9DTE1fUyIsIklOVF9QQV9WIiwiSU5UX1BBX0MiLCJJTlRfUEFfVSIsIklOVF9QRFRfViIsIklOVF9QRFRfQyIsIklOVF9QRFRfVSIsIklOVF9RUllfViIsIklOVF9RUllfUiIsIklOVF9BQkhfQyIsIklOVF9BQkhfVlJGIiwiSU5UX0FCSF9WIiwiSU5UX09UUF9DIl0sInJvbGVzIjpbIlJPTEVfSE1JU19VU0VSIl0sInRlbmFudElkIjoxLCJpZCI6OCwidHlwZSI6ImFjY2VzcyIsImp0aSI6IjM1NWM1ZGY1LWYwNjUtNDBlYi1hNWRjLTM3MzQ5N2E0NmUxZCIsInVzZXJuYW1lIjoib25lIHVzZXIiLCJpYXQiOjE3OTQ5MDM4NDcsImV4cCI6MTc5NDkzOTg0N30.wkRubhWWzsKPs8VrfEoiRF916Bs8dMdrvv38V4KTmw8
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

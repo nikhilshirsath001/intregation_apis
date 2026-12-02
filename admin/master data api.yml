@@ -1,0 +1,18 @@
+info:
+  name: master data api
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: http://localhost:8080/service/claim/api/v1/hmis/admin/master-data
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiJ9.eyJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJJTlRfUFROVF9DIiwiSU5UX1BUTlRfViIsIklOVF9JTlNfViIsIklOVF9JTlNfQyIsIklOVF9FTEdfViIsIklOVF9FTEdfQyIsIklOVF9FTEdfVSIsIklOVF9DTE1fViIsIklOVF9DTE1fQyIsIklOVF9DTE1fVSIsIklOVF9DTE1fUyIsIklOVF9QQV9WIiwiSU5UX1BBX0MiLCJJTlRfUEFfVSIsIklOVF9QRFRfViIsIklOVF9QRFRfQyIsIklOVF9QRFRfVSIsIklOVF9RUllfViIsIklOVF9RUllfUiIsIklOVF9BQkhfQyIsIklOVF9BQkhfVlJGIiwiSU5UX0FCSF9WIiwiSU5UX0RPQ19DIiwiSU5UX0RPQ19WIiwiSU5UX1BZUl9DIiwiSU5UX1BZUl9WIiwiSU5UX01TVERfViIsIklOVF9PVFBfQyJdLCJyb2xlcyI6WyJST0xFX0hNSVNfVVNFUiJdLCJ0ZW5hbnRJZCI6MSwiaWQiOjgsInR5cGUiOiJhY2Nlc3MiLCJqdGkiOiIyYjcwOWQxOC0xZjhmLTQ3OTktYWFkOC1lNzE5MzU4YTAzYTkiLCJ1c2VybmFtZSI6Im9uZSB1c2VyIiwiaWF0IjoxNzk1MDkzNzYzLCJleHAiOjE3OTUxMjk3NjN9.RPISYs859vdUyKDKGl6OFMolRaP3oP0uJKW5RRFs_aE
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
