@@ -47,14 +47,14 @@ http:
         value: |-
           {
             "claimHmisReferenceId": null,
-            "eligibilityHmisReferenceId": null,
+            "eligibilityHmisReferenceId": "46600243",
             "patientReferenceId": "16439096",
             "patientAbhaNumber": "",
             "insuranceClaimId": "",
             "wardName": "test",
             "bedNumber": "2",
             "ipdNumber": "",
-            "claimUse": "Validation",
+            "claimUse": "Auth-Requirements",
             "registrationBioAuth": false,
             "registrationFaceAuth": false,
             "registrationIrisAuth": false,
