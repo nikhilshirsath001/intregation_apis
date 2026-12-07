@@ -44,73 +44,70 @@ http:
     data:
       - name: treatment
         type: text
-        value: |-
+        value: |+
           {
-           "treatmentInfo":{
-                "doctorDetails":[
-                   {
-                      "id":13,
-                      "isActive":true
-                   }
-                ],
-                "diagnosisDetails":[
-                   {
-                      "id":null,
-                      "type":"Admitting Diagnosis",
-                      "presentOnAdmission":"No",
-                      "description":"Acute amebic dysentery",
-                      "code":"A060",
-                      "clinicalStatus":"Inactive",
-                      "severity":"Mild",
-                      "typeDescription":"Admitting diagnosis",
-                      "typeCode":"52870002",
-                      "isActive":true
-                   }
-                ],
-                "procedures":[
-                   {
-                      "id":null,
-                      "code":"MG072C",
-                      "name":"Acute Haemodialysis (Acute Haemodialysis)",
-                      "price":"1500.00",
-                      "isCyclic":false,
-                      "completedCycleCount":0,
-                      "unSpecifiedProcedureName":null,
-                      "unit":"INR",
-                      "unitAmount":1500,
-                      "standalone":"N",
-                      "isEdited":false,
-                      "quantityVal":6,
-                      "categoryCode":"BM",
-                      "categoryName":"Burns Management",
-                      "procedureStatus":null,
-                      "procedureOutcome":null,
-                      "procedureStatusReason":null,
-                      "note":null,
-                      "grossAmount":"1500.00",
-                      "allowedAmount":null,
-                      "usedAmount":1500,
-                      "taxAmount":"0",
-                      "adjudicationAmt":"0",
-                      "procedureDate":"01-11-2026",
-                      "endDate":"06-11-2026",
-                      "isActive":true,
-                      "addons":{
-                         "stratification":[
-                            
-                         ],
-                         "implants":[
-                            
-                         ]
-                      }
-                   }
-                ]
-             },
-          "hmisRequestId":"74492610"
+            "treatmentInfo": {
+              "doctorDetails": [
+                {
+                  "doctorHmisReferenceId": "36137336",
+                  "isActive": true
+                }
+              ],
+              "diagnosisDetails": [
+                {
+                  "id": null,
+                  "type": "Admitting Diagnosis",
+                  "presentOnAdmission": "No",
+                  "description": "Acute amebic dysentery",
+                  "code": "A060",
+                  "clinicalStatus": "Active",
+                  "severity": "Moderate",
+                  "typeDescription": "Admitting diagnosis",
+                  "typeCode": "52870002",
+                  "isActive": true
+                }
+              ],
+              "procedures": [
+                {
+                  "id": null,
+                  "code": "MG072C",
+                  "name": "Acute Haemodialysis (Acute Haemodialysis)",
+                  "price": "1500",
+                  "isCyclic": false,
+                  "completedCycleCount": 0,
+                  "unSpecifiedProcedureName": null,
+                  "unit": "INR",
+                  "unitAmount": "1500",
+                  "standalone": "N",
+                  "isEdited": false,
+                  "quantityVal": "6",
+                  "categoryCode": "MG",
+                  "categoryName": "General Medicine",
+                  "procedureStatus": "",
+                  "procedureOutcome": "",
+                  "procedureStatusReason": "",
+                  "note": "",
+                  "grossAmount": "1500",
+                  "allowedAmount": "1500",
+                  "usedAmount": "9000",
+                  "taxAmount": "0",
+                  "adjudicationAmt": "0",
+                  "procedureDate": "05-12-2026",
+                  "endDate": "06-12-2026",
+                  "isActive": true,
+                  "addons": {
+                    "stratification": [],
+                    "implants": []
+                  }
+                }
+              ]
+            },
+            "claimRefrenceId": "35647115"
           }
+
   auth:
     type: bearer
-    token: eyJhbGciOiJIUzI1NiJ9.eyJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJJTlRfUFROVF9DIiwiSU5UX1BUTlRfViIsIklOVF9JTlNfViIsIklOVF9JTlNfQyIsIklOVF9FTEdfViIsIklOVF9FTEdfQyIsIklOVF9FTEdfVSIsIklOVF9DTE1fViIsIklOVF9DTE1fQyIsIklOVF9DTE1fVSIsIklOVF9DTE1fUyIsIklOVF9QQV9WIiwiSU5UX1BBX0MiLCJJTlRfUEFfVSIsIklOVF9QRFRfViIsIklOVF9QRFRfQyIsIklOVF9QRFRfVSIsIklOVF9RUllfViIsIklOVF9RUllfUiIsIklOVF9BQkhfQyIsIklOVF9BQkhfVlJGIiwiSU5UX0FCSF9WIiwiSU5UX09UUF9DIl0sInJvbGVzIjpbIlJPTEVfSE1JU19VU0VSIl0sInRlbmFudElkIjoxLCJpZCI6OCwidHlwZSI6ImFjY2VzcyIsImp0aSI6IjBjZmMwNmJiLWRhNTEtNDg5Mi1hM2NlLWQ1OThlMGJlMTA5YiIsInVzZXJuYW1lIjoidXNlciBvbmUiLCJpYXQiOjE3OTM4NzI2ODQsImV4cCI6MTc5MzkwODY4NH0.0921Qj-QwOXZffDWq7P-N9JvhIkZcFWdAUlz_YpI6oQ
+    token: ""
 
 settings:
   encodeUrl: true

@@ -44,46 +44,44 @@ http:
     data:
       - name: request
         type: text
-        value: |-
+        value: |
           {
-             "basicInfo":{
-                "abhaNumber":"91621454041826",
-                "claimId":null,
-                "eligibilityReferenceId":"25396033",
-                "patientReferenceId":"75235024",
-                "insuranceClaimId":null,
-                "payerPreauthRef":null,
-                "wardName":"one",
-                "bedNumber":"1",
-                "ipdNumber":"",
-                "purpose":"",
-                "typeOfAdmission":"Emergency",
-                "hospitalizationDueToInjury":"No",
-                "injuryType":"",
-                "patientSpecialization":"Anaesthesia",
-                "patientAdmitDate":"29-11-2026",
-                "patientDischargeDate":"30-11-2026",
-                "patientDischargeTime":"12:31 PM",
-                "patientAdmitTime":"12:00 AM",
-                "claimTypeDescription":"Inpatient care management",
-                "claimTypeCode":"737481003",
-                "claimSubType":"Routine Claim",
-                "claimUse":"query",
-                "priority":"Normal",
-                "patientMedicalHistory":[
-                   
-                ]
-             },
-             "otherInfo":{
-                "outcomeNotes":"",
-                "disposition":"",
-                "inforce":"",
-                "focal":"",
-                "claimRelation":"",
-                "status":"PENDING",
-                "operation":"CLAIM",
-                "actionPerform":"Submit"
-             }
+            "basicInfo": {
+              "abhaNumber": "91621454041826",
+              "claimId": null,
+              "eligibilityReferenceId": "46600243",
+              "patientReferenceId": "16439096",
+              "insuranceClaimId": "0352195253",
+              "payerPreauthRef": null,
+              "wardName": "",
+              "bedNumber": "",
+              "ipdNumber": "",
+              "purpose": "Auth-Requirements,Validation",
+              "typeOfAdmission": "Inpatient Encounter",
+              "hospitalizationDueToInjury": "No",
+              "injuryType": "",
+              "patientSpecialization": "Anaesthesia",
+              "patientAdmitDate": "05-12-2026",
+              "patientDischargeDate": "07-12-2026",
+              "patientAdmitTime": "04:41 PM",
+              "patientDischargeTime": "04:41 PM",
+              "claimTypeDescription": "Inpatient care management",
+              "claimTypeCode": "737481003",
+              "claimSubType": "Routine Claim",
+              "claimUse": "preauthorization",
+              "priority": "Normal",
+              "patientMedicalHistory": []
+            },
+            "otherInfo": {
+              "outcomeNotes": "",
+              "disposition": "",
+              "inforce": null,
+              "focal": null,
+              "claimRelation": "",
+              "status": "DRAFT",
+              "operation": "CLAIM",
+              "actionPerform": "Save"
+            }
           }
   auth:
     type: bearer

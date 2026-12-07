@@ -44,54 +44,67 @@ http:
     data:
       - name: documents
         type: text
-        value: |-
+        value: |+
           {
-             "documentInfo":[
-                {
-                   "fileName":"Any Other",
-                   "sourceType":"WEB",
-                   "docList":[
-                      {
-                         "id":null,
-                         "contentType":"png",
-                         "docTitle":"mermaid-diagram.png",
-                         "clientUploadId":null
-                      }
-                   ]
-                },
-                {
-                   "fileName":"Any Other",
-                   "sourceType":"WEB",
-                   "docList":[
-                      {
-                         "id":null,
-                         "contentType":"png",
-                         "docTitle":"mermaid-diagram (2).png",
-                         "clientUploadId":null
-                      }
-                   ]
-                }
-             ],
-             "dischargeDetails":
-             {
-            "id": null,
-            "dischargeType": "Normal Discharge",
-            "dischargeStage": "CLAIM",
-            "surgeryDate": "26-11-2026",
-            "dischargeDate": "26-11-2026",
-            "lamaDate": null,
-            "deathDate": null,
-            "medicineProvided": true,
-            "authenticationType": "AADHAAR",
-            "proceedWithoutAadhar": false,
-            "consentType": "BIO_AUTHENTICATION",
-            "isActive": true,
-            "dischargeBioAuth": true,
-            "dischargeFaceAuth": false,
-            "dischargeIrisAuth": false
-          }
-             ,
-             "questionnaireAnswers": {
+            "documentInfo": [
+              {
+                "fileName": "Discharge Summary",
+                "sourceType": "WEB",
+                "action": null,
+                "questionnaireCode": null,
+                "linkId": null,
+                "documentType": null,
+                "docList": [
+                  {
+                    "id": null,
+                    "clientUploadId": null,
+                  "contentType":"png",
+                   "docTitle":"mermaid-diagram.png",
+                    "documentSide": null,
+                    "updatedDate": null,
+                    "documentType": null
+                  }
+                ]
+              },
+              {
+                "fileName": "Detailed discharge summary",
+                "sourceType": "WEB",
+                "action": null,
+                "questionnaireCode": null,
+                "linkId": null,
+                "documentType": null,
+                "docList": [
+                  {
+                    "id": null,
+                    "clientUploadId": null,
+                    "contentType":"png",
+                    "docTitle":"mermaid-diagram (2).png",
+                    "categoryType": null,
+                    "documentSide": null,
+                    "updatedDate": null,
+                    "documentType": null
+                  }
+                ]
+              }
+            ],
+            "dischargeDetails": {
+              "id": null,
+              "dischargeType": "Normal Discharge",
+              "dischargeStage": "CLAIM",
+              "surgeryDate": "06-12-2026",
+              "dischargeDate": "07-12-2026",
+              "lamaDate": null,
+              "deathDate": null,
+              "medicineProvided": true,
+              "authenticationType": "AADHAAR",
+              "proceedWithoutAadhar": false,
+              "consentType": "BIO_AUTHENTICATION",
+              "isActive": true,
+              "dischargeBioAuth": true,
+              "dischargeFaceAuth": false,
+              "dischargeIrisAuth": false
+            },
+            "questionnaireAnswers": {
               "100008": {
                 "100019": "Sample Text",
                 "100020": "Sample Text",
@@ -102,13 +115,36 @@ http:
                 "100025": "No",
                 "100027": "No",
                 "100029": "No"
-              }
+              },
+              "100010": {
+                "100035": "Normal",
+                "100037": "Normal",
+                "100038": "Normal",
+                "100039": "Normal",
+                "100040": "No",
+                "100041": "No"
+              },
+              "100011": {
+                "100036": "Self",
+                "100042": "Self",
+                "100043": "Self",
+                "100044": "Self",
+                "100055": "Self",
+                "100056": "Self",
+                "100057": "Self"
+              },
+              "100020": {
+                "100073": "PLANNED",
+                "100074": "2026-12-03T18:30:00.000Z",
+                "100075": "2026-12-02T18:30:00.000Z",
+                "100076": "No"
+              } 
             },
-             "documents":[
-                
-             ],
-             "claimRefrenceId":"26140233"
+            "documents": [],
+            "claimUse": "claim",
+            "claimRefrenceId": "35647115"
           }
+
       - name: files
         type: file
         value:
