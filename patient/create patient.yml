@@ -40,201 +40,105 @@ http:
         contentType: image/png
       - name: integrationPatientDataJson
         type: text
-        value: "{
-
-          \    \"patientDetails\": {
-
-          \      \"id\": null,
-
-          \      \"isChildRegistration\": false,
-
-          \      \"abhaNumber\": \"91-4737-0383-8465\",
-
-          \      \"patientMrNumber\": \"sdfdsfsd\",
-
-          \      \"patientName\": \"Virat Kohli\",
-
-          \      \"patientMob\": \"9876543212\",
-
-          \      \"patientDob\": \"01-02-2002\",
-
-          \      \"age\": \"24 years 8 months\",
-
-          \      \"relation\": \"Injured Party\",
-
-          \      \"gender\": \"Female\",
-
-          \      \"patientCommAddress\": {
-
-          \        \"address\": \"sdfsdf sdf\",
-
-          \        \"pincode\": 400555,
-
-          \        \"state\": \"kkkhkh\",
-
-          \        \"district\": \"uhkhkkjhik\",
-
-          \        \"villageTownCity\": \"hkhkhkh\"
-
-          \      },
-
-          \      \"patientAddress\": {
-
-          \        \"address\": \"Mumbai, Maharashtra\",
-
-          \        \"pincode\": \"896854\",
-
-          \        \"state\": \"Maharastra\",
-
-          \        \"district\": \"Pune\",
-
-          \        \"villageTownCity\": \"New Sangavi\"
-
-          \      },
-
-          \      \"isCommAddressSameAsCardAddress\": false,
-
-          \      \"contactPersonName\": \"sdfsdf\",
-
-          \      \"contactPersonRelationDescription\": \"brother\",
-
-          \      \"contactPersonRelationCode\": \"\",
-
-          \      \"contactPersonRelationUrl\": \"\",
-
-          \      \"contactPersonMobileNumber\": 9887997979,
-
-          \      \"contactPersonGender\": \"Male\",
-
-          \      \"contactPersonAddress\": \"sdfsdfsfddd\",
-
-          \      \"registrationBioAuth\": true,
-
-          \      \"registrationFaceAuth\": false,
-
-          \      \"registrationIrisAuth\": false,
-
-          \      \"subscriberAbhaNumber\": \"91-7887-0261-2243\",
-
-          \      \"subscriberName\": \"sdfsdfsdfsf\",
-
-          \      \"subscriberMob\": 9889879797,
-
-          \      \"subscriberDob\": \"08-10-2026\",
-
-          \      \"subscriberGender\": \"Other\",
-
-          \      \"subscriberId\": \"23423243\"
-
-          \    },
-
-          \    \"patientPolicyDetails\": {
-
-          \      \"insurancePolicyType\": \"Self\",
-
-          \      \"insuranceCompanyName\": \"NHCX Payer\",
-
-          \      \"policyNumber\": \"10151\",
-
-          \      \"policyEndDate\": \"22-10-2027\",
-
-          \      \"memberId\": \"JC8PFTN4E\",
-
-          \      \"policyStartDate\": \"14-10-2026\",
-
-          \      \"insuranceProviderNumber\": \"\",
-
-          \      \"insuranceBenefitStartDate\": \"14-10-2026\",
-
-          \      \"insuranceBenefitEndDate\": \"22-10-2027\",
-
-          \      \"recipientCode\": \"1000003538@hcx\"
-
-          \    },
-
-          \    \"documentInfo\": [
-
-          \      {
-
-          \        \"fileName\": \"Upload Passport Size Photo\",
-
-          \        \"sourceType\": \"WEB\",
-
-          \        \"docList\": [
-
-          \          {
-
-          \            \"contentType\": \"png\",
-
-          \            \"docTitle\": \"mermaid-diagram.png\",
-
-          \            \"documentSide\": \"FRONT\"
-
-          \          }
-
-          \        ]
-
-          \      },
-
-          \      {
-
-          \        \"fileName\": \"Proof Of Identity (PAN)\",
-
-          \        \"sourceType\": \"WEB\",
-
-          \        \"docList\": [
-
-          \          {
-
-          \            \"contentType\": \"png\",
-
-          \            \"docTitle\": \"mermaid-diagram (2).png\",
-
-          \            \"documentSide\": \"FRONT\"
-
-          \          }
-
-          \        ]
-
-          \      },
-
-          \      {
-
-          \        \"fileName\": \"Proof of Address (Aadhaar Card)\",
-
-          \        \"sourceType\": \"WEB\",
-
-          \        \"docList\": [
-
-          \          {
-
-          \            \"contentType\": \"png\",
-
-          \            \"docTitle\": \"mermaid-diagram (2).png\",
-
-          \            \"documentSide\": \"FRONT\"
-
-          \          },
-
-          \          {
-
-          \            \"contentType\": \"png\",
-
-          \            \"docTitle\": \"mermaid-diagram (2).png\",
-
-          \            \"documentSide\": \"BACK\"
-
-          \          }
-
-          \        ]
-
-          \      }
-
-          \    ]
-
-          \  }
-
-          \ "
+        value: |+
+          {
+              "patientDetails": {
+                "id": null,
+                "isChildRegistration": false,
+                "abhaNumber": "91-4737-0383-8465",
+                "patientMrNumber": "sdfdsfsd",
+                "patientName": "Virat Kohli",
+                "patientMob": "9876543212",
+                "patientDob": "01-02-2002",
+                "age": "24 years 8 months",
+                "relation": "Injured Party",
+                "gender": "Female",
+                "patientCommAddress": {
+                  "address": "sdfsdf sdf",
+                  "pincode": 400555,
+                  "state": "kkkhkh",
+                  "district": "uhkhkkjhik",
+                  "villageTownCity": "hkhkhkh"
+                },
+                "patientAddress": {
+                  "address": "Mumbai, Maharashtra",
+                  "pincode": "896854",
+                  "state": "Maharastra",
+                  "district": "Pune",
+                  "villageTownCity": "New Sangavi"
+                },
+                "isCommAddressSameAsCardAddress": false,
+                "contactPersonName": "sdfsdf",
+                "contactPersonRelationDescription": "brother",
+                "contactPersonRelationCode": "",
+                "contactPersonRelationUrl": "",
+                "contactPersonMobileNumber": 9887997979,
+                "contactPersonGender": "Male",
+                "contactPersonAddress": "sdfsdfsfddd",
+                "registrationBioAuth": true,
+                "registrationFaceAuth": false,
+                "registrationIrisAuth": false,
+                "subscriberAbhaNumber": "91-7887-0261-2243",
+                "subscriberName": "sdfsdfsdfsf",
+                "subscriberMob": 9889879797,
+                "subscriberDob": "08-10-2026",
+                "subscriberGender": "Other",
+                "subscriberId": "23423243"
+              },
+              "patientPolicyDetails": {
+                "insurancePolicyType": "Self",
+                "insuranceCompanyName": "SHA HP",
+                "policyNumber": "PMJAY/HP/S/G",
+                "policyEndDate": "22-10-2027",
+                "memberId": "JC8PFTN4E",
+                "policyStartDate": "14-10-2026",
+                "insuranceProviderNumber": "",
+                "insuranceBenefitStartDate": "14-10-2026",
+                "insuranceBenefitEndDate": "22-10-2027",
+                "recipientCode": "1518@hcx"
+              },
+              "documentInfo": [
+                {
+                  "fileName": "Upload Passport Size Photo",
+                  "sourceType": "WEB",
+                  "docList": [
+                    {
+                      "contentType": "png",
+                      "docTitle": "mermaid-diagram.png",
+                      "documentSide": "FRONT"
+                    }
+                  ]
+                },
+                {
+                  "fileName": "Proof Of Identity (PAN)",
+                  "sourceType": "WEB",
+                  "docList": [
+                    {
+                      "contentType": "png",
+                      "docTitle": "mermaid-diagram (2).png",
+                      "documentSide": "FRONT"
+                    }
+                  ]
+                },
+                {
+                  "fileName": "Proof of Address (Aadhaar Card)",
+                  "sourceType": "WEB",
+                  "docList": [
+                    {
+                      "contentType": "png",
+                      "docTitle": "mermaid-diagram (2).png",
+                      "documentSide": "FRONT"
+                    },
+                    {
+                      "contentType": "png",
+                      "docTitle": "mermaid-diagram (2).png",
+                      "documentSide": "BACK"
+                    }
+                  ]
+                }
+              ]
+            }
+           
   auth:
     type: bearer
     token: ""
