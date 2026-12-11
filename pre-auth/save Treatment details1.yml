@@ -44,7 +44,7 @@ http:
     data:
       - name: treatment
         type: text
-        value: |+
+        value: |
           {
             "treatmentInfo": {
               "doctorDetails": [
@@ -61,7 +61,7 @@ http:
                   "description": "Acute amebic dysentery",
                   "code": "A060",
                   "clinicalStatus": "Active",
-                  "severity": "Moderate",
+                  "severity": "Mild",
                   "typeDescription": "Admitting diagnosis",
                   "typeCode": "52870002",
                   "isActive": true
@@ -70,41 +70,53 @@ http:
               "procedures": [
                 {
                   "id": null,
-                  "code": "MG072C",
-                  "name": "Acute Haemodialysis (Acute Haemodialysis)",
-                  "price": "1500",
+                  "code": "SG033A",
+                  "name": "Management of Pilonidal Sinus (Management of Pilonidal Sinus)",
+                  "price": 5625,
                   "isCyclic": false,
                   "completedCycleCount": 0,
                   "unSpecifiedProcedureName": null,
                   "unit": "INR",
-                  "unitAmount": "1500",
-                  "standalone": "N",
+                  "unitAmount": 5625,
+                  "quantityVal": 1,
                   "isEdited": false,
-                  "quantityVal": "6",
-                  "categoryCode": "MG",
-                  "categoryName": "General Medicine",
+                  "categoryCode": "SG",
+                  "categoryName": "General Surgery",
                   "procedureStatus": "",
                   "procedureOutcome": "",
                   "procedureStatusReason": "",
+                  "standalone": "N",
                   "note": "",
-                  "grossAmount": "1500",
-                  "allowedAmount": "1500",
-                  "usedAmount": "9000",
+                  "grossAmount": 5625,
+                  "allowedAmount": 5625,
+                  "usedAmount": 5625,
                   "taxAmount": "0",
                   "adjudicationAmt": "0",
-                  "procedureDate": "05-12-2026",
-                  "endDate": "06-12-2026",
+                  "procedureDate": "08-12-2026",
+                  "endDate": "09-12-2026",
                   "isActive": true,
                   "addons": {
-                    "stratification": [],
+                    "stratification": [
+                      {
+                        "id": null,
+                        "code": "STRAT004a",
+                        "name": "Local Anesthesia",
+                        "price": 0,
+                        "unit": "INR",
+                        "type": "STRATIFICATION",
+                        "specification": null,
+                        "unitPrice": null,
+                        "prescriptionType": null,
+                        "isActive": true
+                      }
+                    ],
                     "implants": []
                   }
                 }
               ]
             },
-            "claimRefrenceId": "35647115"
+            "claimRefrenceId": "48252978"
           }
-
   auth:
     type: bearer
     token: ""

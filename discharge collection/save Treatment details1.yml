@@ -1,0 +1,129 @@
+info:
+  name: save Treatment details1
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/service/claim/api/v1/hmis/provider/submit/treatment
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Accept-Language
+      value: en-US,en;q=0.9
+    - name: Connection
+      value: keep-alive
+    - name: Origin
+      value: http://localhost:4200
+    - name: Referer
+      value: http://localhost:4200/
+    - name: Sec-Fetch-Dest
+      value: empty
+    - name: Sec-Fetch-Mode
+      value: cors
+    - name: Sec-Fetch-Site
+      value: same-site
+    - name: User-Agent
+      value: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/154.0.0.0 Safari/537.36
+    - name: X-Requested-With
+      value: XMLHttpRequest
+    - name: sec-ch-ua
+      value: '"Chromium";v="154", "Google Chrome";v="154", "Not A^(Brand";v="99"'
+    - name: sec-ch-ua-mobile
+      value: ?0
+    - name: sec-ch-ua-platform
+      value: '"Windows"'
+    - name: Cookie
+      value: AuthToken=eyJhbGciOiJIUzI1NiJ9.eyJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJVU0VfQyIsIlVTRV9VIiwiVVNFX1YiLCJJTlNfViIsIklOU19DIiwiRUxHX1YiLCJFTEdfVSIsIkVMR19DIiwiQ0xNX1YiLCJDTE1fQyIsIkNMTV9VIiwiQ0xNX1MiLCJDTE1fQSIsIlBBX1YiLCJQQV9DIiwiUEFfVSIsIlBBX0EiLCJQRFRfViIsIlBEVF9DIiwiUERUX1UiLCJQRFRfQSIsIlFSWV9WIiwiUVJZX1IiLCJCSUxfViIsIkJJTF9VIiwiUFROVF9DIiwiUFROVF9WIiwiQUJIX0MiLCJBQkhfVlJGIiwiQUJIX1YiXSwicm9sZXMiOlsiUk9MRV9GQUNJTElUWV9BRE1JTiJdLCJ0ZW5hbnRJZCI6MSwiaWQiOjQsInR5cGUiOiJhY2Nlc3MiLCJqdGkiOiI5ZDk5MmIzNy01NmM3LTRmNTMtYjJjYi02NWMxZDk5ZWVjZTMiLCJ1c2VybmFtZSI6IlBhcmFtb3VudCBBZG1pbiIsImlhdCI6MTc5MzYwMzI1NSwiZXhwIjoxNzkzNjM5MjU1fQ.hxNkUSOfe9kGzmwv0cdCbiPkvFwO-ajVBNYa3dHvDmQ
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiJ9.eyJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJVU0VfQyIsIlVTRV9VIiwiVVNFX1YiLCJJTlNfViIsIklOU19DIiwiRUxHX1YiLCJFTEdfVSIsIkVMR19DIiwiQ0xNX1YiLCJDTE1fQyIsIkNMTV9VIiwiQ0xNX1MiLCJDTE1fQSIsIlBBX1YiLCJQQV9DIiwiUEFfVSIsIlBBX0EiLCJQRFRfViIsIlBEVF9DIiwiUERUX1UiLCJQRFRfQSIsIlFSWV9WIiwiUVJZX1IiLCJCSUxfViIsIkJJTF9VIiwiUFROVF9DIiwiUFROVF9WIiwiQUJIX0MiLCJBQkhfVlJGIiwiQUJIX1YiXSwicm9sZXMiOlsiUk9MRV9GQUNJTElUWV9BRE1JTiJdLCJ0ZW5hbnRJZCI6MSwiaWQiOjQsInR5cGUiOiJhY2Nlc3MiLCJqdGkiOiI5ZDk5MmIzNy01NmM3LTRmNTMtYjJjYi02NWMxZDk5ZWVjZTMiLCJ1c2VybmFtZSI6IlBhcmFtb3VudCBBZG1pbiIsImlhdCI6MTc5MzYwMzI1NSwiZXhwIjoxNzkzNjM5MjU1fQ.hxNkUSOfe9kGzmwv0cdCbiPkvFwO-ajVBNYa3dHvDmQ
+    - name: Content-Type
+      value: multipart/form-data
+  body:
+    type: multipart-form
+    data:
+      - name: treatment
+        type: text
+        value: |
+          {
+            "treatmentInfo": {
+              "doctorDetails": [
+                {
+                  "doctorHmisReferenceId": "36137336",
+                  "isActive": true
+                }
+              ],
+              "diagnosisDetails": [
+                {
+                  "id": null,
+                  "type": "Admitting Diagnosis",
+                  "presentOnAdmission": "No",
+                  "description": "Acute amebic dysentery",
+                  "code": "A060",
+                  "clinicalStatus": "Active",
+                  "severity": "Mild",
+                  "typeDescription": "Admitting diagnosis",
+                  "typeCode": "52870002",
+                  "isActive": true
+                }
+              ],
+              "procedures": [
+                {
+                  "id": null,
+                  "code": "SG033A",
+                  "name": "Management of Pilonidal Sinus (Management of Pilonidal Sinus)",
+                  "price": 5625,
+                  "isCyclic": false,
+                  "completedCycleCount": 0,
+                  "unSpecifiedProcedureName": null,
+                  "unit": "INR",
+                  "unitAmount": 5625,
+                  "quantityVal": 1,
+                  "isEdited": false,
+                  "categoryCode": "SG",
+                  "categoryName": "General Surgery",
+                  "procedureStatus": "",
+                  "procedureOutcome": "",
+                  "procedureStatusReason": "",
+                  "standalone": "N",
+                  "note": "",
+                  "grossAmount": 5625,
+                  "allowedAmount": 5625,
+                  "usedAmount": 5625,
+                  "taxAmount": "0",
+                  "adjudicationAmt": "0",
+                  "procedureDate": "08-12-2026",
+                  "endDate": "09-12-2026",
+                  "isActive": true,
+                  "addons": {
+                    "stratification": [
+                      {
+                        "id": null,
+                        "code": "STRAT004a",
+                        "name": "Local Anesthesia",
+                        "price": 0,
+                        "unit": "INR",
+                        "type": "STRATIFICATION",
+                        "specification": null,
+                        "unitPrice": null,
+                        "prescriptionType": null,
+                        "isActive": true
+                      }
+                    ],
+                    "implants": []
+                  }
+                }
+              ]
+            },
+            "claimRefrenceId": "48252978"
+          }
+  auth:
+    type: bearer
+    token: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

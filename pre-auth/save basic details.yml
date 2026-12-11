@@ -45,6 +45,7 @@ http:
       - name: request
         type: text
         value: |
+          
           {
             "basicInfo": {
               "abhaNumber": "91621454041826",
@@ -53,18 +54,18 @@ http:
               "patientReferenceId": "16439096",
               "insuranceClaimId": "0352195253",
               "payerPreauthRef": null,
-              "wardName": "",
-              "bedNumber": "",
+              "wardName": "Test",
+              "bedNumber": "1",
               "ipdNumber": "",
-              "purpose": "Auth-Requirements,Validation",
-              "typeOfAdmission": "Inpatient Encounter",
+              "purpose": "Validation,Auth-Requirements",
+              "typeOfAdmission": "Emergency",
               "hospitalizationDueToInjury": "No",
               "injuryType": "",
               "patientSpecialization": "Anaesthesia",
-              "patientAdmitDate": "05-12-2026",
-              "patientDischargeDate": "07-12-2026",
-              "patientAdmitTime": "04:41 PM",
-              "patientDischargeTime": "04:41 PM",
+              "patientAdmitDate": "08-12-2026",
+              "patientDischargeDate": "09-12-2026",
+              "patientDischargeTime": "12:16 PM",
+              "patientAdmitTime": "12:16 PM",
               "claimTypeDescription": "Inpatient care management",
               "claimTypeCode": "737481003",
               "claimSubType": "Routine Claim",
@@ -75,9 +76,11 @@ http:
             "otherInfo": {
               "outcomeNotes": "",
               "disposition": "",
-              "inforce": null,
-              "focal": null,
+              "inforce": "",
+              "focal": "",
               "claimRelation": "",
+              "enhancementDate": null,
+
               "status": "DRAFT",
               "operation": "CLAIM",
               "actionPerform": "Save"

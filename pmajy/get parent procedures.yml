@@ -1,0 +1,44 @@
+info:
+  name: get parent procedures
+  type: http
+  seq: 2
+
+http:
+  method: get
+  url: http://localhost:8080/service/claim/api/hmis/pmjay/allowed-parent-procedures?procedureCode=SL026A&categoryCode=BM&policyCode=100155-IN0210000290&policyNumber=PMJAY/HP/S/G
+  headers:
+    - name: sec-ch-ua-platform
+      value: '"Windows"'
+    - name: Referer
+      value: http://localhost:4200/
+    - name: X-Requested-With
+      value: XMLHttpRequest
+    - name: User-Agent
+      value: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+    - name: Accept
+      value: application/json
+    - name: sec-ch-ua
+      value: '"Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"'
+    - name: sec-ch-ua-mobile
+      value: ?0
+  params:
+    - name: procedureCode
+      value: SL026A
+      type: query
+    - name: categoryCode
+      value: BM
+      type: query
+    - name: policyCode
+      value: 100155-IN0210000290
+      type: query
+    - name: policyNumber
+      value: PMJAY/HP/S/G
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

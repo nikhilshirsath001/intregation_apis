@@ -44,11 +44,11 @@ http:
     data:
       - name: documents
         type: text
-        value: |+
+        value: |-
           {
             "documentInfo": [
               {
-                "fileName": "Discharge Summary",
+                "fileName": "Clinical notes",
                 "sourceType": "WEB",
                 "action": null,
                 "questionnaireCode": null,
@@ -58,8 +58,9 @@ http:
                   {
                     "id": null,
                     "clientUploadId": null,
-                  "contentType":"png",
-                   "docTitle":"mermaid-diagram.png",
+                    "contentType": "png",
+                    "docTitle":"mermaid-diagram (1).png",
+                    "categoryType": null,
                     "documentSide": null,
                     "updatedDate": null,
                     "documentType": null
@@ -67,7 +68,7 @@ http:
                 ]
               },
               {
-                "fileName": "Detailed discharge summary",
+                "fileName": "histopathology",
                 "sourceType": "WEB",
                 "action": null,
                 "questionnaireCode": null,
@@ -77,7 +78,27 @@ http:
                   {
                     "id": null,
                     "clientUploadId": null,
-                    "contentType":"png",
+                    "contentType": "png",
+                   "docTitle":"mermaid-diagram.png",
+                    "categoryType": null,
+                    "documentSide": null,
+                    "updatedDate": null,
+                    "documentType": null
+                  }
+                ]
+              },
+              {
+                "fileName": "Emergency Justification",
+                "sourceType": "WEB",
+                "action": null,
+                "questionnaireCode": null,
+                "linkId": null,
+                "documentType": null,
+                "docList": [
+                  {
+                    "id": null,
+                    "clientUploadId": null,
+                    "contentType": "png",
                     "docTitle":"mermaid-diagram (2).png",
                     "categoryType": null,
                     "documentSide": null,
@@ -87,23 +108,7 @@ http:
                 ]
               }
             ],
-            "dischargeDetails": {
-              "id": null,
-              "dischargeType": "Normal Discharge",
-              "dischargeStage": "CLAIM",
-              "surgeryDate": "06-12-2026",
-              "dischargeDate": "07-12-2026",
-              "lamaDate": null,
-              "deathDate": null,
-              "medicineProvided": true,
-              "authenticationType": "AADHAAR",
-              "proceedWithoutAadhar": false,
-              "consentType": "BIO_AUTHENTICATION",
-              "isActive": true,
-              "dischargeBioAuth": true,
-              "dischargeFaceAuth": false,
-              "dischargeIrisAuth": false
-            },
+            "dischargeDetails": null,
             "questionnaireAnswers": {
               "100008": {
                 "100019": "Sample Text",
@@ -134,17 +139,19 @@ http:
                 "100057": "Self"
               },
               "100020": {
-                "100073": "PLANNED",
-                "100074": "2026-12-03T18:30:00.000Z",
-                "100075": "2026-12-02T18:30:00.000Z",
+                "100073": "EMERGENCY",
+                "100074": "2026-12-07T18:30:00.000Z",
+                "100075": "2026-12-07T18:30:00.000Z",
                 "100076": "No"
-              } 
+              },
+              "100024": {
+                "100095": "Sample Text"
+              }
             },
             "documents": [],
-            "claimUse": "claim",
-            "claimRefrenceId": "35647115"
+            "claimUse": "preauthorization",
+            "claimRefrenceId": "48252978"
           }
-
       - name: files
         type: file
         value:
@@ -154,6 +161,11 @@ http:
         type: file
         value:
           - C:\Users\nikhil.shirsath\Downloads\mermaid-diagram (2).png
+        contentType: image/png
+      - name: files
+        type: file
+        value:
+          - C:\Users\nikhil.shirsath\Downloads\mermaid-diagram (1).png
         contentType: image/png
   auth:
     type: bearer
