@@ -1,0 +1,160 @@
+info:
+  name: save discharge details1
+  type: http
+  seq: 2
+
+http:
+  method: post
+  url: http://localhost:8080/service/claim/api/v1/hmis/provider/submit/discharge-details
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiJ9.eyJhcHBsaWNhdGlvblR5cGUiOiJXRUIiLCJob3NwaXRhbElkIjoxLCJwZXJtaXNzaW9ucyI6WyJJTlRfUFROVF9DIiwiSU5UX1BUTlRfViIsIklOVF9JTlNfViIsIklOVF9JTlNfQyIsIklOVF9FTEdfViIsIklOVF9FTEdfQyIsIklOVF9FTEdfVSIsIklOVF9DTE1fViIsIklOVF9DTE1fQyIsIklOVF9DTE1fVSIsIklOVF9DTE1fUyIsIklOVF9QQV9WIiwiSU5UX1BBX0MiLCJJTlRfUEFfVSIsIklOVF9QRFRfViIsIklOVF9QRFRfQyIsIklOVF9QRFRfVSIsIklOVF9RUllfViIsIklOVF9RUllfUiIsIklOVF9BQkhfQyIsIklOVF9BQkhfVlJGIiwiSU5UX0FCSF9WIiwiSU5UX0RPQ19DIiwiSU5UX0RPQ19WIiwiSU5UX1BZUl9DIiwiSU5UX1BZUl9WIiwiSU5UX01TVERfViIsIklOVF9QQ0RSX1YiLCJJTlRfT1RQX0MiLCJJTlRfUVNUTlJZX1YiXSwicm9sZXMiOlsiUk9MRV9ITUlTX1VTRVIiXSwidGVuYW50SWQiOjEsImlkIjo4LCJ0eXBlIjoiYWNjZXNzIiwianRpIjoiZmViYjgxYmUtZWUxYy00NDljLWI3YTQtOGI0NzYyMGM4YjIxIiwidXNlcm5hbWUiOiJvbmUgdXNlciIsImlhdCI6MTc5NzIyNDMwOCwiZXhwIjoxNzk3MjYwMzA4fQ.6PDubRrjtUUOBNwk_7q-GLPQVtlbZdKuZiyj5Rf9o9k
+    - name: Content-Type
+      value: multipart/form-data
+  body:
+    type: multipart-form
+    data:
+      - name: request
+        type: text
+        value: |-
+          {
+            "documentInfo": [
+              {
+                "fileName": "Clinical notes",
+                "sourceType": "WEB",
+                "action": null,
+                "questionnaireCode": null,
+                "linkId": null,
+                "documentType": null,
+                "docList": [
+                  {
+                    "id": null,
+                    "clientUploadId": null,
+                    "contentType": "png",
+                    "docTitle":"mermaid-diagram (1).png",
+                    "categoryType": null,
+                    "documentSide": null,
+                    "updatedDate": null,
+                    "documentType": null
+                  }
+                ]
+              },
+              {
+                "fileName": "histopathology",
+                "sourceType": "WEB",
+                "action": null,
+                "questionnaireCode": null,
+                "linkId": null,
+                "documentType": null,
+                "docList": [
+                  {
+                    "id": null,
+                    "clientUploadId": null,
+                    "contentType": "png",
+                   "docTitle":"mermaid-diagram.png",
+                    "categoryType": null,
+                    "documentSide": null,
+                    "updatedDate": null,
+                    "documentType": null
+                  }
+                ]
+              },
+              {
+                "fileName": "Emergency Justification",
+                "sourceType": "WEB",
+                "action": null,
+                "questionnaireCode": null,
+                "linkId": null,
+                "documentType": null,
+                "docList": [
+                  {
+                    "id": null,
+                    "clientUploadId": null,
+                    "contentType": "png",
+                    "docTitle":"mermaid-diagram (2).png",
+                    "categoryType": null,
+                    "documentSide": null,
+                    "updatedDate": null,
+                    "documentType": null
+                  }
+                ]
+              }
+            ],
+            	"dischargeDetails": {
+          		"id": null ,
+          		"dischargeType": "NORMAL",
+          		"dischargeStage": "After Surgery",
+          		"surgeryDate": "09-12-2026",
+          		"dischargeDate": "10-12-2026",
+          		"lamaDate": null,
+          		"deathDate": null,
+          		"medicineProvided": true,
+          		"authenticationType": null,
+          		"proceedWithoutAadhar": null,
+          		"consentType": null,
+          		"isActive": null,
+          		"dischargeBioAuth": false,
+          		"dischargeFaceAuth": false,
+          		"dischargeIrisAuth": false
+          	},
+            "questionnaireAnswers": {
+              "100008": {
+                "100019": "Sample Text",
+                "100020": "Sample Text",
+                "100021": "Sample Text",
+                "100022": "Sample Text",
+                "100023": "Sample Text",
+                "100024": "No",
+                "100025": "No",
+                "100027": "No",
+                "100029": "No"
+              },
+              "100010": {
+                "100035": "Normal",
+                "100037": "Normal",
+                "100038": "Normal",
+                "100039": "Normal",
+                "100040": "No",
+                "100041": "No"
+              },
+              "100011": {
+                "100036": "Self",
+                "100042": "Self",
+                "100043": "Self",
+                "100044": "Self",
+                "100055": "Self",
+                "100056": "Self",
+                "100057": "Self"
+              },
+              "100020": {
+                "100073": "EMERGENCY",
+                "100074": "2026-12-07T18:30:00.000Z",
+                "100075": "2026-12-07T18:30:00.000Z",
+                "100076": "No"
+              },
+              "100024": {
+                "100095": "Sample Text"
+              }
+            },
+            "documents": [],
+            "claimUse": "predetermination",
+            "actionPerform":"Save",
+            "claimReferenceId": "48252978"
+          }
+      - name: files
+        type: file
+        value: C:\Users\nikhil.shirsath\Downloads\mermaid-diagram.png
+      - name: files
+        type: file
+        value: C:\Users\nikhil.shirsath\Downloads\mermaid-diagram (2).png
+      - name: files
+        type: file
+        value: C:\Users\nikhil.shirsath\Downloads\mermaid-diagram (1).png
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

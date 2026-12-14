@@ -1,0 +1,139 @@
+info:
+  name: save settlement details
+  type: http
+  seq: 13
+
+http:
+  method: POST
+  url: http://localhost:8080/service/claim/api/v1/hmis/provider/submit/discharge-details
+  body:
+    type: multipart-form
+    data:
+      - name: request
+        type: text
+        value: |-
+          {
+            "documentInfo": [
+              {
+                "fileName": "Intra procedure clinical photograph",
+                "sourceType": "WEB",
+                "docList": [
+                  {
+                    "id": null,
+                    "contentType": "png",
+                    "docTitle": "er_diagaram_for_auth.png",
+                    "clientUploadId": "Intra procedure clinical photograph_1797244466713"
+                  }
+                ]
+              },
+              {
+                "fileName": "detailed operative notes",
+                "sourceType": "WEB",
+                "docList": [
+                  {
+                    "id": null,
+                    "contentType": "png",
+                    "docTitle": "OneHCX Interactor System Architecture.png",
+                    "clientUploadId": "detailed operative notes_1797244475371"
+                  }
+                ]
+              },
+              {
+                "fileName": "Medicine Slip",
+                "sourceType": "WEB",
+                "docList": [
+                  {
+                    "id": null,
+                    "contentType": "png",
+                    "docTitle": "mermaid-diagram.png",
+                    "clientUploadId": "Medicine Slip_1797244485832"
+                  }
+                ]
+              },
+              {
+                "fileName": "Discharge Summary",
+                "sourceType": "WEB",
+                "docList": [
+                  {
+                    "id": null,
+                    "contentType": "png",
+                    "docTitle": "ChatGPT Image Oct 6, 2026, 12_03_08 PM.png",
+                    "clientUploadId": "Discharge Summary_1797244496267"
+                  }
+                ]
+              },
+              {
+                "fileName": "In Treatment Photo with Doctor/PMAM",
+                "sourceType": "WEB",
+                "docList": [
+                  {
+                    "id": null,
+                    "contentType": "png",
+                    "docTitle": "image (6).png",
+                    "clientUploadId": "In Treatment Photo with Doctor/PMAM_1797244332678"
+                  }
+                ]
+              }
+            ],
+            	"dischargeDetails": {
+              "id": 15,
+              "dischargeType": "LAMA",
+              "dischargeStage": "Before Surgery",
+              "surgeryDate": "12-12-2026",
+              "dischargeDate": null,
+              "lamaDate": "14-12-2026",
+              "deathDate": null,
+              "medicineProvided": false,
+              "dischargeBioAuth": false,
+              "dischargeFaceAuth": false,
+              "dischargeIrisAuth": false
+            },
+            "questionnaireAnswers": {
+              "100136": {
+                "100101": "2026-12-11T18:30:00.000Z",
+                "100115": "Before Surgery/Treatment",
+                "101403": {
+                  "clientUploadId": "In Treatment Photo with Doctor/PMAM_1797244332678"
+                },
+                "103044": "2026-12-13T18:30:00.000Z",
+                "103119": "No"
+              }
+            },
+            "documents": [],
+            "claimUse": "claim",
+            "actionPerform":"Save",
+            "claimReferenceId": "48252978"
+          }
+      - name: files
+        type: file
+        value:
+          - C:\Users\nikhil.shirsath\Downloads\er_diagaram_for_auth.png
+        contentType: image/png
+      - name: files
+        type: file
+        value:
+          - C:\Users\nikhil.shirsath\Downloads\image (6).png
+        contentType: image/png
+      - name: files
+        type: file
+        value:
+          - C:\Users\nikhil.shirsath\Downloads\mermaid-diagram.png
+        contentType: image/png
+      - name: files
+        type: file
+        value:
+          - C:\Users\nikhil.shirsath\Downloads\ChatGPT Image Oct 6, 2026, 12_03_08 PM.png
+        contentType: image/png
+      - name: files
+        type: file
+        value:
+          - C:\Users\nikhil.shirsath\Downloads\OneHCX Interactor System Architecture.png
+        contentType: image/png
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

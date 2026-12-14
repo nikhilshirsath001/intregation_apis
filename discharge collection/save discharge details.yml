@@ -15,120 +15,88 @@ http:
           {
             "documentInfo": [
               {
-                "fileName": "Clinical notes",
+                "fileName": "Intra procedure clinical photograph",
                 "sourceType": "WEB",
-                "action": null,
-                "questionnaireCode": null,
-                "linkId": null,
-                "documentType": null,
                 "docList": [
                   {
                     "id": null,
-                    "clientUploadId": null,
                     "contentType": "png",
-                    "docTitle":"mermaid-diagram (1).png",
-                    "categoryType": null,
-                    "documentSide": null,
-                    "updatedDate": null,
-                    "documentType": null
+                    "docTitle": "er_diagaram_for_auth.png",
+                    "clientUploadId": "Intra procedure clinical photograph_1797244466713"
                   }
                 ]
               },
               {
-                "fileName": "histopathology",
+                "fileName": "detailed operative notes",
                 "sourceType": "WEB",
-                "action": null,
-                "questionnaireCode": null,
-                "linkId": null,
-                "documentType": null,
                 "docList": [
                   {
                     "id": null,
-                    "clientUploadId": null,
                     "contentType": "png",
-                   "docTitle":"mermaid-diagram.png",
-                    "categoryType": null,
-                    "documentSide": null,
-                    "updatedDate": null,
-                    "documentType": null
+                    "docTitle": "OneHCX Interactor System Architecture.png",
+                    "clientUploadId": "detailed operative notes_1797244475371"
                   }
                 ]
               },
               {
-                "fileName": "Emergency Justification",
+                "fileName": "Medicine Slip",
                 "sourceType": "WEB",
-                "action": null,
-                "questionnaireCode": null,
-                "linkId": null,
-                "documentType": null,
                 "docList": [
                   {
                     "id": null,
-                    "clientUploadId": null,
                     "contentType": "png",
-                    "docTitle":"mermaid-diagram (2).png",
-                    "categoryType": null,
-                    "documentSide": null,
-                    "updatedDate": null,
-                    "documentType": null
+                    "docTitle": "mermaid-diagram.png",
+                    "clientUploadId": "Medicine Slip_1797244485832"
+                  }
+                ]
+              },
+              {
+                "fileName": "Discharge Summary",
+                "sourceType": "WEB",
+                "docList": [
+                  {
+                    "id": null,
+                    "contentType": "png",
+                    "docTitle": "ChatGPT Image Oct 6, 2026, 12_03_08 PM.png",
+                    "clientUploadId": "Discharge Summary_1797244496267"
+                  }
+                ]
+              },
+              {
+                "fileName": "In Treatment Photo with Doctor/PMAM",
+                "sourceType": "WEB",
+                "docList": [
+                  {
+                    "id": null,
+                    "contentType": "png",
+                    "docTitle": "image (6).png",
+                    "clientUploadId": "In Treatment Photo with Doctor/PMAM_1797244332678"
                   }
                 ]
               }
             ],
             	"dischargeDetails": {
-          		"id": null ,
-          		"dischargeType": "NORMAL",
-          		"dischargeStage": "After Surgery",
-          		"surgeryDate": "09-12-2026",
-          		"dischargeDate": "10-12-2026",
-          		"lamaDate": null,
-          		"deathDate": null,
-          		"medicineProvided": true,
-          		"authenticationType": null,
-          		"proceedWithoutAadhar": null,
-          		"consentType": null,
-          		"isActive": null,
-          		"dischargeBioAuth": false,
-          		"dischargeFaceAuth": false,
-          		"dischargeIrisAuth": false
-          	},
+              "id": 15,
+              "dischargeType": "LAMA",
+              "dischargeStage": "Before Surgery",
+              "surgeryDate": "12-12-2026",
+              "dischargeDate": null,
+              "lamaDate": "14-12-2026",
+              "deathDate": null,
+              "medicineProvided": false,
+              "dischargeBioAuth": false,
+              "dischargeFaceAuth": false,
+              "dischargeIrisAuth": false
+            },
             "questionnaireAnswers": {
-              "100008": {
-                "100019": "Sample Text",
-                "100020": "Sample Text",
-                "100021": "Sample Text",
-                "100022": "Sample Text",
-                "100023": "Sample Text",
-                "100024": "No",
-                "100025": "No",
-                "100027": "No",
-                "100029": "No"
-              },
-              "100010": {
-                "100035": "Normal",
-                "100037": "Normal",
-                "100038": "Normal",
-                "100039": "Normal",
-                "100040": "No",
-                "100041": "No"
-              },
-              "100011": {
-                "100036": "Self",
-                "100042": "Self",
-                "100043": "Self",
-                "100044": "Self",
-                "100055": "Self",
-                "100056": "Self",
-                "100057": "Self"
-              },
-              "100020": {
-                "100073": "EMERGENCY",
-                "100074": "2026-12-07T18:30:00.000Z",
-                "100075": "2026-12-07T18:30:00.000Z",
-                "100076": "No"
-              },
-              "100024": {
-                "100095": "Sample Text"
+              "100136": {
+                "100101": "2026-12-11T18:30:00.000Z",
+                "100115": "Before Surgery/Treatment",
+                "101403": {
+                  "clientUploadId": "In Treatment Photo with Doctor/PMAM_1797244332678"
+                },
+                "103044": "2026-12-13T18:30:00.000Z",
+                "103119": "No"
               }
             },
             "documents": [],
@@ -139,17 +107,27 @@ http:
       - name: files
         type: file
         value:
+          - C:\Users\nikhil.shirsath\Downloads\er_diagaram_for_auth.png
+        contentType: image/png
+      - name: files
+        type: file
+        value:
+          - C:\Users\nikhil.shirsath\Downloads\image (6).png
+        contentType: image/png
+      - name: files
+        type: file
+        value:
           - C:\Users\nikhil.shirsath\Downloads\mermaid-diagram.png
         contentType: image/png
       - name: files
         type: file
         value:
-          - C:\Users\nikhil.shirsath\Downloads\mermaid-diagram (2).png
+          - C:\Users\nikhil.shirsath\Downloads\ChatGPT Image Oct 6, 2026, 12_03_08 PM.png
         contentType: image/png
       - name: files
         type: file
         value:
-          - C:\Users\nikhil.shirsath\Downloads\mermaid-diagram (1).png
+          - C:\Users\nikhil.shirsath\Downloads\OneHCX Interactor System Architecture.png
         contentType: image/png
   auth: inherit
 
