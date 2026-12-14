@@ -1,0 +1,30 @@
+info:
+  name: patient supporting info save
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://localhost:8080/service/claim/api/v1/hmis/provider/submit/pre-auth/patient-support
+  body:
+    type: multipart-form
+    data:
+      - name: patientSupport
+        type: text
+        value: |-
+          {
+            "patientSupportingInfo": {
+              "cyanosis": false,
+              "oedema": false,
+              "medicoLegalStatus": false
+            },
+            "claimRefrenceId":"48252978"
+            }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
