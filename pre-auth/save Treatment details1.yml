@@ -45,6 +45,7 @@ http:
       - name: treatment
         type: text
         value: |
+          
           {
             "treatmentInfo": {
               "doctorDetails": [
@@ -67,55 +68,48 @@ http:
                   "isActive": true
                 }
               ],
+             
               "procedures": [
                 {
                   "id": null,
-                  "code": "SG033A",
-                  "name": "Management of Pilonidal Sinus (Management of Pilonidal Sinus)",
-                  "price": 5625,
+                  "code": "MG072C",
+                  "name": "Acute Haemodialysis (Acute Haemodialysis)",
+                  "price": 1500,
                   "isCyclic": false,
                   "completedCycleCount": 0,
                   "unSpecifiedProcedureName": null,
                   "unit": "INR",
-                  "unitAmount": 5625,
-                  "quantityVal": 1,
+                  "unitAmount": 1500,
+                  "quantityVal": 6,
                   "isEdited": false,
-                  "categoryCode": "SG",
-                  "categoryName": "General Surgery",
+                  "categoryCode": "BM",
+                  "categoryName": "Burns Management",
                   "procedureStatus": "",
                   "procedureOutcome": "",
                   "procedureStatusReason": "",
                   "standalone": "N",
                   "note": "",
-                  "grossAmount": 5625,
-                  "allowedAmount": 5625,
-                  "usedAmount": 5625,
+                  "grossAmount": 1500,
+                  "allowedAmount": 0,
+                  "usedAmount": 9000,
                   "taxAmount": "0",
                   "adjudicationAmt": "0",
-                  "procedureDate": "08-12-2026",
-                  "endDate": "09-12-2026",
+                  "procedureDate": "15-12-2026",
+                  "endDate": "16-12-2026",
                   "isActive": true,
                   "addons": {
                     "stratification": [
-                      {
-                        "id": null,
-                        "code": "STRAT004a",
-                        "name": "Local Anesthesia",
-                        "price": 0,
-                        "unit": "INR",
-                        "type": "STRATIFICATION",
-                        "specification": null,
-                        "unitPrice": null,
-                        "prescriptionType": null,
-                        "isActive": true
-                      }
+                      
                     ],
-                    "implants": []
+                    "implants": [
+                      
+                    ]
                   }
                 }
               ]
+                 
             },
-            "claimRefrenceId": "48252978"
+            "claimRefrenceId": "67756173"
           }
   auth:
     type: bearer

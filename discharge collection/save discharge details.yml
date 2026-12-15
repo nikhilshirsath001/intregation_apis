@@ -76,7 +76,7 @@ http:
               }
             ],
             	"dischargeDetails": {
-              "id": 15,
+              "id": null,
               "dischargeType": "LAMA",
               "dischargeStage": "Before Surgery",
               "surgeryDate": "12-12-2026",
@@ -102,7 +102,7 @@ http:
             "documents": [],
             "claimUse": "predetermination",
             "actionPerform":"Save",
-            "claimReferenceId": "48252978"
+            "claimReferenceId": "11141254"
           }
       - name: files
         type: file

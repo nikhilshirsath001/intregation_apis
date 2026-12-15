@@ -45,65 +45,42 @@ http:
       - name: documents
         type: text
         value: |-
+          
           {
-            "documentInfo": [
+             "documentInfo": [
               {
                 "fileName": "Clinical notes",
                 "sourceType": "WEB",
-                "action": null,
-                "questionnaireCode": null,
-                "linkId": null,
-                "documentType": null,
                 "docList": [
                   {
                     "id": null,
-                    "clientUploadId": null,
                     "contentType": "png",
-                    "docTitle":"mermaid-diagram (1).png",
-                    "categoryType": null,
-                    "documentSide": null,
-                    "updatedDate": null,
-                    "documentType": null
-                  }
-                ]
-              },
-              {
-                "fileName": "histopathology",
-                "sourceType": "WEB",
-                "action": null,
-                "questionnaireCode": null,
-                "linkId": null,
-                "documentType": null,
-                "docList": [
-                  {
-                    "id": null,
-                    "clientUploadId": null,
-                    "contentType": "png",
-                   "docTitle":"mermaid-diagram.png",
-                    "categoryType": null,
-                    "documentSide": null,
-                    "updatedDate": null,
-                    "documentType": null
+                    "docTitle": "mermaid-diagram.png",
+                    "clientUploadId": "Clinical notes_1797341025758"
                   }
                 ]
               },
               {
                 "fileName": "Emergency Justification",
                 "sourceType": "WEB",
-                "action": null,
-                "questionnaireCode": null,
-                "linkId": null,
-                "documentType": null,
                 "docList": [
                   {
                     "id": null,
-                    "clientUploadId": null,
                     "contentType": "png",
-                    "docTitle":"mermaid-diagram (2).png",
-                    "categoryType": null,
-                    "documentSide": null,
-                    "updatedDate": null,
-                    "documentType": null
+                    "docTitle": "mermaid-diagram (2).png",
+                    "clientUploadId": "Emergency Justification_1797341036439"
+                  }
+                ]
+              },
+              {
+                "fileName": "histopathology",
+                "sourceType": "WEB",
+                "docList": [
+                  {
+                    "id": null,
+                    "contentType": "png",
+                    "docTitle": "mermaid-diagram (1).png",
+                    "clientUploadId": "histopathology_1797341056268"
                   }
                 ]
               }
@@ -140,17 +117,122 @@ http:
               },
               "100020": {
                 "100073": "EMERGENCY",
-                "100074": "2026-12-07T18:30:00.000Z",
-                "100075": "2026-12-07T18:30:00.000Z",
+                "100074": "2026-12-15T18:30:00.000Z",
+                "100075": "2026-12-12T18:30:00.000Z",
                 "100076": "No"
               },
               "100024": {
                 "100095": "Sample Text"
               }
             },
-            "documents": [],
+            "documents": [
+              {
+                "id": 36,
+                "code": "MAND0003",
+                "display": "Clinical notes",
+                "text": null,
+                "referenceUrl": null,
+                "documentStage": "preauthorization",
+                "categoryCode": "BM",
+                "procedureCode": "MG072C",
+                "status": "active",
+                "docCatCode": "CD",
+                "docCatDescription": null
+              },
+              {
+                "id": 31,
+                "code": "DCR",
+                "display": "Discharge Summary",
+                "text": null,
+                "referenceUrl": null,
+                "documentStage": "claim",
+                "categoryCode": "BM",
+                "procedureCode": "MG072C",
+                "status": "active",
+                "docCatCode": "HDS",
+                "docCatDescription": "Hospital discharge summary"
+              },
+              {
+                "id": 45,
+                "code": "MAND0021",
+                "display": "Intra procedure clinical photograph",
+                "text": null,
+                "referenceUrl": null,
+                "documentStage": "claim",
+                "categoryCode": "BM",
+                "procedureCode": "MG072C",
+                "status": "active",
+                "docCatCode": "DIA",
+                "docCatDescription": "Diagnostic report"
+              },
+              {
+                "id": 34,
+                "code": "ODN",
+                "display": "Emergency Justification",
+                "text": null,
+                "referenceUrl": null,
+                "documentStage": "preauthorization",
+                "categoryCode": "BM",
+                "procedureCode": "MG072C",
+                "status": "active",
+                "docCatCode": "OTH",
+                "docCatDescription": "Emergency Justification"
+              },
+              {
+                "id": 37,
+                "code": "MAND0176",
+                "display": "histopathology",
+                "text": null,
+                "referenceUrl": null,
+                "documentStage": "preauthorization",
+                "categoryCode": "BM",
+                "procedureCode": "MG072C",
+                "status": "active",
+                "docCatCode": "DIA",
+                "docCatDescription": "Diagnostic report"
+              },
+              {
+                "id": 33,
+                "code": "ODN",
+                "display": "Medicine Slip",
+                "text": null,
+                "referenceUrl": null,
+                "documentStage": "claim",
+                "categoryCode": "BM",
+                "procedureCode": "MG072C",
+                "status": "active",
+                "docCatCode": "OTH",
+                "docCatDescription": "Medicine Slip"
+              },
+              {
+                "id": 32,
+                "code": "FIR",
+                "display": "MLD - FIR Report",
+                "text": null,
+                "referenceUrl": null,
+                "documentStage": "preauthorization",
+                "categoryCode": "BM",
+                "procedureCode": "MG072C",
+                "status": "active",
+                "docCatCode": "FIR",
+                "docCatDescription": "FIR Copy"
+              },
+              {
+                "id": 44,
+                "code": "MAND0160",
+                "display": "detailed operative notes",
+                "text": null,
+                "referenceUrl": null,
+                "documentStage": "claim",
+                "categoryCode": "BM",
+                "procedureCode": "MG072C",
+                "status": "active",
+                "docCatCode": "DIA",
+                "docCatDescription": "Diagnostic report"
+              }
+            ],
             "claimUse": "preauthorization",
-            "claimRefrenceId": "48252978"
+            "claimRefrenceId": "67756173"
           }
       - name: files
         type: file
